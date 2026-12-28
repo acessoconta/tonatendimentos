@@ -1,0 +1,15 @@
+TONATENDIMENTOS — ARQUIVOS PARA HOSPEDAGEM (28/12/2026)
+
+1. Faça uma cópia de segurança do site antigo.
+2. Extraia este ZIP no seu computador.
+3. Envie TODO o conteúdo extraído à pasta pública da hospedagem (public_html, www, htdocs ou a pasta definida pelo seu provedor).
+4. Deixe index.html diretamente nessa pasta, junto com assets, favicon.svg e as pastas das páginas internas. Não envie apenas index.html e não coloque o site dentro de uma subpasta.
+5. Acesse seu endereço e confira as páginas. Se ainda aparecer a versão antiga, atualize com Ctrl+F5 e limpe o cache da hospedagem, caso exista.
+
+Inclui 9 páginas HTML, estilos, scripts e o ícone da marca.
+Todos os links de contato e atendimento abrem diretamente o WhatsApp (11) 95835-8975 no endereço enviado pelo proprietário, sem passar por /contato.
+A página /contato permanece disponível para quem abrir esse endereço diretamente.
+A mensagem do WhatsApp foi mantida exatamente como enviada, incluindo a grafia Tonatedimentos; o nome do site é Tonatendimentos.
+
+Não requer Node.js, banco de dados nem instalação de programas na hospedagem. Precisa de uma hospedagem que sirva arquivos HTML, CSS e JavaScript.
+O site deve ser enviado à raiz pública do domínio. O ZIP não inclui publicação automática nem configuração de domínio.
